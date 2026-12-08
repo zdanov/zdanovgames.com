@@ -1,3 +1,4 @@
+/* styles.css */
 /* Base Layout & Theme */
 * {
   box-sizing: border-box;
@@ -41,6 +42,7 @@ h2 {
 
 h3 {
   font-size: 1.25rem;
+  margin-top: 1rem;
   margin-bottom: 0.4rem;
 }
 
@@ -56,12 +58,55 @@ h3 a:hover {
 h4 {
   font-size: 1rem;
   color: #aaaaaa;
-  margin-top: 1.25rem;
+  margin-top: 1.75rem;
   margin-bottom: 0.5rem;
 }
 
 p {
   color: #cccccc;
+  font-size: 0.95rem;
+}
+
+.detail {
+  margin-top: 0.6rem;
+  color: #aaaaaa;
+}
+
+/* Cover image */
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+}
+
+/* Play button + feedback link */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+.button {
+  display: inline-block;
+  background-color: #e5602b;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 4px;
+}
+
+.button:hover {
+  background-color: #f0743f;
+}
+
+.link-secondary {
+  color: #61afef;
   font-size: 0.95rem;
 }
 
@@ -103,6 +148,21 @@ p {
 
 .releases-table td a:hover {
   text-decoration: underline;
+}
+
+/* Earlier work (small, muted) */
+.earlier {
+  margin-top: 2.5rem;
+  color: #777777;
+  font-size: 0.85rem;
+}
+
+.earlier a {
+  color: #999999;
+}
+
+.earlier a:hover {
+  color: #ffffff;
 }
 
 /* Footer */
