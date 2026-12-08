@@ -67,6 +67,13 @@ p {
   font-size: 0.95rem;
 }
 
+.lede {
+  margin-top: 0.2rem;
+  margin-bottom: 0.6rem;
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
 .detail {
   margin-top: 0.6rem;
   color: #aaaaaa;
