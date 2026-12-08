@@ -42,7 +42,7 @@ h2 {
 
 h3 {
   font-size: 1.25rem;
-  margin-top: 1rem;
+  margin-top: 0;
   margin-bottom: 0.4rem;
 }
 
@@ -79,13 +79,40 @@ p {
   color: #aaaaaa;
 }
 
-/* Cover image */
+/* Cover image beside the text (stacks on narrow screens) */
+.game-top {
+  display: flex;
+  gap: 1.75rem;
+  align-items: flex-start;
+}
+
+.cover-link {
+  flex: 0 0 340px;
+}
+
+.game-text {
+  flex: 1;
+  min-width: 0;
+}
+
 .cover {
   display: block;
   width: 100%;
   height: auto;
   border: 1px solid #2a2a2a;
   border-radius: 4px;
+}
+
+@media (max-width: 720px) {
+  .game-top {
+    flex-direction: column;
+  }
+
+  .cover-link {
+    flex: none;
+    width: 100%;
+    max-width: 420px;
+  }
 }
 
 /* Play button + feedback link */
