@@ -40,8 +40,8 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
-.game+h2 {
-  margin-top: 2.75rem;
+.game {
+  margin-bottom: 4rem;
 }
 
 h3 {
