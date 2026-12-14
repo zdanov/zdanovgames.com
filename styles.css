@@ -40,6 +40,10 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
+.game+h2 {
+  margin-top: 2.75rem;
+}
+
 h3 {
   font-size: 1.25rem;
   margin-top: 0;
@@ -122,6 +126,10 @@ p {
   gap: 1.25rem;
   flex-wrap: wrap;
   margin-top: 1.25rem;
+}
+
+.wip .actions {
+  margin-top: 0.75rem;
 }
 
 .button {
